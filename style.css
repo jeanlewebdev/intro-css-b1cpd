@@ -1,0 +1,41 @@
+.rouge-gras{
+    color: red;
+    font-weight: bold;
+}
+
+.vert{
+    color: green;
+}
+
+.contour{
+    border : red 5px solid;
+    border-radius : 12px
+}
+.boite{
+    border: coral 1px solid; 
+    height: 65px;
+    width: 65px;
+    
+    color: yellow;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50%;
+
+}
+.putois{
+        background-image: url("putois.png");
+
+}
+.furet{
+        background-image: url("furet2.png");
+
+}
+.marmotte{
+        background-image: url("marmotte.png");
+
+}
+.ecureuil{
+        background-image: url("ecureuil.png");
+
+}
